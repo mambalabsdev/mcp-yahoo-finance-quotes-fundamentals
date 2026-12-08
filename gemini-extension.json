@@ -1,0 +1,25 @@
+{
+  "name": "mcp-yahoo-finance-quotes-fundamentals",
+  "version": "1.0.4",
+  "description": "MCP server for Yahoo Finance Quotes and Fundamentals. Stock quotes, valuation ratios, financial statements, price history, and dividends per ticker. No Yahoo login or key. Runs on Apify. Clay-ready output.",
+  "mcpServers": {
+    "mcp-yahoo-finance-quotes-fundamentals": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-yahoo-finance-quotes-fundamentals"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${APIFY_TOKEN}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "APIFY_TOKEN",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "envVar": "APIFY_TOKEN",
+      "sensitive": true
+    }
+  ]
+}
