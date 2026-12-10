@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-yahoo-finance-quotes-fundamentals"
+        "@mambalabsdev/mcp-yahoo-finance-quotes-fundamentals@1.0.4"
       ],
       "env": {
         "APIFY_TOKEN": "your-apify-token"
