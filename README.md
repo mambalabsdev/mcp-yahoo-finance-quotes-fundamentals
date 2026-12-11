@@ -18,7 +18,7 @@ An MCP server for the Mamba Labs Yahoo Finance Quotes and Fundamentals actor on 
 
 ## What it does
 
-Give tickers or company names. For each symbol you get one summary row: price, change, volume, day and 52 week range, market cap, valuation ratios, sector, and the latest annual revenue, net income, EBITDA, free cash flow, assets, debt, cash, EPS, and shares. Ask for fundamentals, price_history, or dividends to add flat rows per statement line and period, per price bar, or per dividend.
+Give tickers or company names. For each symbol you get one summary row: price, change, volume, day and 52 week range, where the price sits in that range (`pct_of_52w_range`, `pct_from_52w_high`), market cap, valuation ratios, sector, and the latest annual revenue, net income, EBITDA, free cash flow, assets, debt, cash, EPS, and shares. Ask for fundamentals, price_history, or dividends to add flat rows per statement line and period, per price bar, or per dividend.
 
 All of the work runs on Apify. This package is a thin client that starts the actor run, waits for it, and hands back the dataset rows.
 

@@ -211,7 +211,7 @@ server.registerTool(
   {
     title: "Get Yahoo Finance quotes and fundamentals",
     description:
-      "Read Yahoo Finance for tickers or company names: a summary row per symbol (price, change, volume, 52 week range, market cap, P/E, P/S, P/B, EV ratios, latest annual revenue, net income, EBITDA, free cash flow, debt, cash, EPS, sector) plus optional flat rows for annual or quarterly statement lines, price bars, and dividends. Stocks on any exchange, ETFs, indexes, crypto, FX. No Yahoo account or key.",
+      "Read Yahoo Finance for tickers or company names: a summary row per symbol (price, change, volume, 52 week range, pct_of_52w_range, pct_from_52w_high, market cap, P/E, P/S, P/B, EV ratios, latest annual revenue, net income, EBITDA, free cash flow, debt, cash, EPS, sector) plus optional flat rows for annual or quarterly statement lines, price bars, and dividends. Stocks on any exchange, ETFs, indexes, crypto, FX. No Yahoo account or key.",
     annotations: {
       title: "Get Yahoo Finance quotes and fundamentals",
       readOnlyHint: false,
