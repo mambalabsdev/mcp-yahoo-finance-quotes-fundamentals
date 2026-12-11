@@ -4,6 +4,8 @@
 
 An MCP server for the Mamba Labs Yahoo Finance Quotes and Fundamentals actor on Apify. Read Yahoo Finance for your tickers and get a summary row per symbol plus flat statement and price rows.
 
+![Yahoo Finance Quotes and Fundamentals output sample](docs/screenshots/yahoo-finance-quotes-fundamentals.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
