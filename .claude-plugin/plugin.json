@@ -1,7 +1,7 @@
 {
   "name": "mamba-yahoo-finance-quotes-fundamentals",
   "displayName": "Yahoo Finance Quotes and Fundamentals",
-  "version": "1.0.4",
+  "version": "1.0.6",
   "description": "MCP server for Yahoo Finance Quotes and Fundamentals. Stock quotes, valuation ratios, financial statements, price history, and dividends per ticker. No Yahoo login or key. Runs on Apify. Clay-ready output.",
   "author": {
     "name": "Mamba Labs",
@@ -37,7 +37,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-yahoo-finance-quotes-fundamentals@1.0.4"
+        "@mambalabsdev/mcp-yahoo-finance-quotes-fundamentals@1.0.6"
       ],
       "env": {
         "APIFY_TOKEN": "${user_config.apify_token}"
